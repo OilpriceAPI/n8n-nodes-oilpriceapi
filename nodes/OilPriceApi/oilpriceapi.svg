@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="OilPriceAPI">
+  <rect width="64" height="64" rx="14" fill="#0F172A"/>
+  <path d="M32 10C32 10 16 27.6 16 39.2C16 48.04 23.16 55 32 55C40.84 55 48 48.04 48 39.2C48 27.6 32 10 32 10Z" fill="#F59E0B"/>
+  <path d="M23 41L29 35L34 39L42 30" fill="none" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="30" r="2.6" fill="#0F172A"/>
+</svg>

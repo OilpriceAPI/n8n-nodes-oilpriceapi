@@ -1,0 +1,68 @@
+{
+  "name": "n8n-nodes-oilpriceapi",
+  "version": "1.0.0",
+  "description": "Official n8n community node for OilPriceAPI — live energy prices, freight fuel surcharge receipts, and offline Ed25519 cryptographic verification.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "oilpriceapi",
+    "energy",
+    "oil-prices",
+    "brent-crude",
+    "wti",
+    "diesel",
+    "fuel-surcharge",
+    "freight",
+    "bunker-fuel",
+    "futures",
+    "ed25519",
+    "cryptographic-receipt"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.oilpriceapi.com",
+  "author": {
+    "name": "OilPriceAPI",
+    "email": "support@oilpriceapi.com",
+    "url": "https://www.oilpriceapi.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OilpriceAPI/n8n-nodes-oilpriceapi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OilpriceAPI/n8n-nodes-oilpriceapi/issues"
+  },
+  "main": "index.js",
+  "files": [
+    "dist",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/OilPriceApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/OilPriceApi/OilPriceApi.node.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/copy-assets.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.7.3"
+  }
+}
